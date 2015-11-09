@@ -34,7 +34,9 @@ För att installera de moduler som finns definerade i `package.json` skriver man
 npm install
 ````
 
-Någon pushade och gick hem från mötet utan att uppdatera guiden...
+### SASS libraries
+
+# TODO: Add more specific installation of Bitters, Neat
 
 ````Bash
 sudo gem install bitters
