@@ -33,7 +33,7 @@ sudo npm install npm -g
 Installera en global version av Grunt's Command Line Interface (CLI)
 
 ````Bash
-npm install -g grunt-cli
+sudo npm install -g grunt-cli
 ````
 
 ### Package dependencies
