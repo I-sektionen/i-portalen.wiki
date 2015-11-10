@@ -25,7 +25,7 @@ Ladda ner och installera [NodeJS](https://nodejs.org "Node JS")
 Följer med NodeJS. Efter installation av NodeJS kan du kontrollera och uppgradera till senaste versionen med:   
 
 ```Bash
-sudo npm install npm -g.
+sudo npm install npm -g
 
 ```
 
