@@ -42,7 +42,7 @@ NPM använder sig av en fil som heter `package.json` för konfiguration. Där fi
 För att installera de moduler som finns definerade i `package.json` skriver man
 
 ````Bash
-npm install
+sudo npm install
 ````
 
 ### SASS libraries
