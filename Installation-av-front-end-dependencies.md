@@ -15,6 +15,12 @@ Installera genom att köra
 ### Node
 Ladda ner och installera [NodeJS](https://nodejs.org "Node JS")
 
+````bash
+    sudo apt-get install nodejs-legacy
+````
+
+
+
 ### Node package manager (NPM)
 Följer med NodeJS. Efter installation av NodeJS kan du kontrollera och uppgradera till senaste versionen med:   
 
