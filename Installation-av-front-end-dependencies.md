@@ -1,5 +1,10 @@
 ## Installation av front-end
 
+### Linux? Kör detta först för att skaffa gem
+````bash
+    sudo apt-get install ruby-full
+````
+
 ### SASS
 Installera genom att köra 
 
