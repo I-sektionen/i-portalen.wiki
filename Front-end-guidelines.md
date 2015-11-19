@@ -8,11 +8,11 @@ Vill man placera knappar bredvid varandra används en ´.button-group-item' elle
 
 Exempel.
 
-    `<div class="button-group">
+    <div class="button-group">
         <label>
             <input class="action-button-group-item" type="submit" value="Logga in">
         </label>
         <label>
            <a href="####" class="button-group-item">Glömt lösenord?</a>
         </label>
-    </div>`
+    </div>
