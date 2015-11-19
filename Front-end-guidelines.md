@@ -1,0 +1,7 @@
+# En guide till front-end
+
+## Buttons
+Det finns två knappar för klasser `.button` och `.action-button`. Används för vanliga knappar, respektive knappar där man vill indikera en interaktion tydligare. Bra exempel är att `.action-button`används för 'Logga in' och `.button` för 'Glömt lösenord'. Dessa klasser kan sättas på vanliga element för att ge dem knapputseende, men fungerar och på vanliga `button`
+
+## Button group
+Vill man placera knappar bredvid varandra används en ´.button-group-item' eller en `.action-button-group-item`. Använd dessa då knappar ska ligga i anslutning till varandra. Dessa måste placeras i en `.button-group´
