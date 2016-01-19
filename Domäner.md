@@ -38,7 +38,8 @@ Om du ska peka en domän till en webbsida som tillexempel att isektionen.se (dom
 1. Välj domänen i listan och tryck redigera
    * Service: Vidarebefodring
    * Typ av omdirigering: Server redirect (301)
-   * Mål-URL: http(s)://**www**.domänen-du-ändrar.se _Ja den ska peka på sig själv, det viktiga är att du har med www_
+   * Mål-URL: http(s)://**www**.domänen-du-ändrar.se
+     _Ja den ska peka på sig själv, det viktiga är att du har med www_
 1. Spara
 1. Gå in under Domäner och Webbplatser -> DNS
 1. Mata in **MX** raderna en i taget som du kopierade innan kom ihåg att siffran har betydelse
