@@ -27,7 +27,7 @@ Så här lägger du till en domän i organisationens Google-konto:
 **Observera att ändringar som görs under `Domäner och Webbplatser -> Webbplatser` kan påverka/radera inställningar under `Domäner och Webbplatser -> DNS` kopiera dem innan du gör några ändringar**
 
 ### Ändra pekningen av en domän
-Om du ska peka en domän till en webbsida som tillexempel att isektionen.se ska peka på isektionen-webgroup2.rhcloud.com och det ska se ut som att du är på isektionen.se så ska du följa de här stegen i binero:
+Om du ska peka en domän till en webbsida som tillexempel att isektionen.se (domänen-du-ändrar.se) ska peka på isektionen-webgroup2.rhcloud.com (domänen.du-vill-peka-till.se) och det ska se ut som att du är på isektionen.se så ska du följa de här stegen i binero:
 
 1. Gå in under Domäner och Webbplatser -> DNS
 1. Välj webbplatsen du vill peka om.
@@ -42,6 +42,11 @@ Om du ska peka en domän till en webbsida som tillexempel att isektionen.se ska 
 1. Spara
 1. Gå in under Domäner och Webbplatser -> DNS
 1. Mata in **MX** raderna en i taget som du kopierade innan kom ihåg att siffran har betydelse
+1. Tryck på redigera på subdomänen www
+   * Subdomän: www
+   * Type: CNAME
+   * TTL: 7200
+   * Data: domänen.du-vill-peka-till.se
 1. **Du är nu klar**
 
 ### DNS-records för mail
