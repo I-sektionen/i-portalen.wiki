@@ -24,10 +24,7 @@ Så här lägger du till en domän i organisationens Google-konto:
 
 
 ## Binero
-
-https://www.binero.se/
-### Lägg till en domän
-
+**Observera att ändringar som görs under `Domäner och Webbplatser -> Webbplatser` kan påverka/radera inställningar under `Domäner och Webbplatser -> DNS` kopiera dem innan du gör några ändringar**
 
 ### Ändra pekningen av en domän
 Om du ska peka en domän till en webbsida som tillexempel att isektionen.se ska peka på isektionen-webgroup2.rhcloud.com och det ska se ut som att du är på isektionen.se så ska du följa de här stegen i binero:
