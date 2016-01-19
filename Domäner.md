@@ -1,7 +1,6 @@
 # Domäner
 Vi har våra domäner hos [Binero](https://www.binero.se/)
 
-* 
 ## Mail
 Så här lägger du till en domän i organisationens Google-konto:
 
@@ -31,7 +30,22 @@ https://www.binero.se/
 
 
 ### Ändra pekningen av en domän
+Om du ska peka en domän till en webbsida som tillexempel att isektionen.se ska peka på isektionen-webgroup2.rhcloud.com och det ska se ut som att du är på isektionen.se så ska du följa de här stegen i binero:
 
+1. Gå in under Domäner och Webbplatser -> DNS
+1. Välj webbplatsen du vill peka om.
+1. Kopiera eventuella rader av typen MX som är för mailstödet till en textfil eller liknande, siffran framför är också viktig. Skulle du lyckas ta bort dem utan att notera dem så bör det vara som i tabellen här [DNS-records för mail](#dns-records-f%C3%B6r-mail)
+1. Leta sedan upp subdomänet www och notera värdet för denna.
+1. Radera raden för www
+1. Gå in under Domäner och Webbplatser -> Webbplatser
+1. Välj domänen i listan och tryck redigera
+   * Service: Vidarebefodring
+   * Typ av omdirigering: Server redirect (301)
+   * Mål-URL: http(s)://**www**.domänen-du-ändrar.se
+1. Spara
+1. Gå in under Domäner och Webbplatser -> DNS
+1. Mata in **MX** raderna en i taget som du kopierade innan kom ihåg att siffran har betydelse
+1. **Du är nu klar**
 
 ### DNS-records för mail
 
