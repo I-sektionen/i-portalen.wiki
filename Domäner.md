@@ -2,7 +2,12 @@
 Vi har våra domäner hos [Binero](https://www.binero.se/)
 
 ## Binero
+
+***
+
 **Observera att ändringar som görs under `Domäner och Webbplatser -> Webbplatser` kan påverka/radera inställningar under `Domäner och Webbplatser -> DNS` kopiera dem innan du gör några ändringar**
+
+***
 
 ### Ändra pekningen av en domän
 Om du ska peka en domän till en webbsida som tillexempel att isektionen.se (domänen-du-ändrar.se) ska peka på isektionen-webgroup2.rhcloud.com (domänen.du-vill-peka-till.se) och det ska se ut som att du är på isektionen.se så ska du följa de här stegen i binero:
@@ -26,7 +31,7 @@ Om du ska peka en domän till en webbsida som tillexempel att isektionen.se (dom
    * Type: CNAME
    * TTL: 7200
    * Data: domänen.du-vill-peka-till.se
-1. **Du är nu klar**
+1. **Du är nu klar** (på binero iaf, du behöver fortfarande lägga till den på ex openshift)
 
 ### DNS-records för mail
 
