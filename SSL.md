@@ -61,8 +61,16 @@ sudo cp /etc/letsencrypt/archive/www.i-portalen.se . -R
 
 Navigera sedan till https://openshift.redhat.com/app/login och logga in med de hemliga inloggen som finns på driven.
 
-Klicka på iportalen gearet
 
+
+
+* Klicka på iportalen gearet
+* Sedan på change alias
+* Klicka på edit
+* SSL Certificate: fullchain1.pem
+  SSL Certificate Chain: (tom)
+  Certificate Private Key: privkey1.pem
+  Private Key Pass Phrase: (tom)
 
 
 ```
