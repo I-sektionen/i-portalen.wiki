@@ -15,6 +15,9 @@ user_name = "foobar"
 str = "Ditt namn: %s" % username
 ```
 
+## Översättingar
+All text i python filer som syns för användare skall ha ugettext or ugettext_lazy
+
 # Django
 
 ## models
