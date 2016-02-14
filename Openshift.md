@@ -23,6 +23,8 @@ I framförallt "iportalen_django/iportalen/settings.py" används miljövariabler
 * AWS_STORAGE_BUCKET_NAME (Från S3)
 * SEND_EMAIL (Om satt till strängen TRUE så skickas mail)
 * EMAIL_PASSWORD (Lösenord till kontot noreply@i-portalen.se)
+* KOBRA_USER (Användarnamnet till Kobra)
+* KOBRA_PASSWORD (Lösenord till Kobra)
 
 För att sätta eller lista aktuella en miljövariabler används RHC:
     
