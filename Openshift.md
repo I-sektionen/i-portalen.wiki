@@ -16,6 +16,14 @@ Rhc är ett kommandofönster verktyp (command line tool). Det vill säga det kan
 ## Miljövariabler
 I framförallt "iportalen_django/iportalen/settings.py" används miljövariabler. Dessa är variabler som är satta i systemet omkring. Tex lösenord till externa system sätts här, detta för att undvika att lösenord sprids via GIT. Även inställningar för olika instanser. Ett exempel är hur mail inte skickas från development instansen. Det variabler som är "våra" som bör sättas/ej sättas är:
 (I listan så står det NYCKEL = värde, x betyder att värdet ska vara "hemligt")
-* DJANGO_SECRET_KEY = x
-* SSL_ENABLED = TRUE
-* AWS_ACCESS_KEY_ID
+* DJANGO_SECRET_KEY (är en hemlig nyckel, bör ändras regelbundet men då loggas användare ut)
+* SSL_ENABLED (om den är lika med strängen TRUE så slås ssl på, kräver certifikat!)
+* AWS_ACCESS_KEY_ID (Från S3)
+* AWS_SECRET_ACCESS_KEY (Från S3)
+* AWS_STORAGE_BUCKET_NAME (Från S3)
+* SEND_EMAIL (Om satt till strängen TRUE så skickas mail)
+* EMAIL_PASSWORD (Lösenord till kontot noreply@i-portalen.se)
+
+För att sätta eller lista aktuella en miljövariabler används RHC:
+    rhc list-env iportalen -l webmaster@island.liu.se
+    rhc set-env SEND_EMAIL=TRUE -a iportalen -l webmaster@island.liu.se
