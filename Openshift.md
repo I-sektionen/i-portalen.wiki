@@ -15,7 +15,7 @@ Rhc är ett kommandofönster verktyp (command line tool). Det vill säga det kan
 
 ## Miljövariabler
 I framförallt "iportalen_django/iportalen/settings.py" används miljövariabler. Dessa är variabler som är satta i systemet omkring. Tex lösenord till externa system sätts här, detta för att undvika att lösenord sprids via GIT. Även inställningar för olika instanser. Ett exempel är hur mail inte skickas från development instansen. Det variabler som är "våra" som bör sättas/ej sättas är:
-(I listan så står det NYCKEL = värde, x betyder att värdet ska vara "hemligt")
+
 * DJANGO_SECRET_KEY (är en hemlig nyckel, bör ändras regelbundet men då loggas användare ut)
 * SSL_ENABLED (om den är lika med strängen TRUE så slås ssl på, kräver certifikat!)
 * AWS_ACCESS_KEY_ID (Från S3)
