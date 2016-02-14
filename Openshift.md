@@ -25,5 +25,6 @@ I framförallt "iportalen_django/iportalen/settings.py" används miljövariabler
 * EMAIL_PASSWORD (Lösenord till kontot noreply@i-portalen.se)
 
 För att sätta eller lista aktuella en miljövariabler används RHC:
+    
     rhc list-env iportalen -l webmaster@island.liu.se
     rhc set-env SEND_EMAIL=TRUE -a iportalen -l webmaster@island.liu.se
