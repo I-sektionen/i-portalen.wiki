@@ -25,7 +25,7 @@ När en sida varit oredigerad en längre tid bör ett mail skickas ut till den a
 - In order to improve user securtiy add minimum length of password (Django 1.9) _#issue 161_
 
 ### Användarförslag
-Dessa förslag är idéer från användare som vi vill spara men som vi inte ser att vi inom en överskådlig framtid kommer genomföra.
+Dessa förslag är idéer från användare som vi vill spara men som vi inte ser att vi inom en överskådlig framtid kommer genomföra. Issue nr är för att kunna öppna det gamla issuet när utveckling av idén påbörjas.
 
 - Flödesruta (för närliggande deadlines) som flyter i början av feeden _#issue 187_
 - Användare ska kunna ha förtur till vissa event _#issue 141_
@@ -34,4 +34,7 @@ Dessa förslag är idéer från användare som vi vill spara men som vi inte ser
 - Rekrytering via i-portalen _#issue 266_
    
    Utskott och föreningar skall kunna rekrytera tillsammans på en gemensam sida där man skall kunna annonsera och söka medlemmar
-- instagramflöde på organisationssidor _#issue 267_
+- Instagramflöde på organisationssidor _#issue 267_
+- Exjobbsportal _#issue 411_
+- Påminnelsemail när event du är anmäld till närmar sig _#issue 410_
+- Stöd för fler språkighet _#issue 192_, _#issue 193_
