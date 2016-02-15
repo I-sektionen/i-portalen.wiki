@@ -21,20 +21,20 @@ Datautbyte med servern (login, hämta artiklar, event) borde ske asynkront för 
 När en sida varit oredigerad en längre tid bör ett mail skickas ut till den ansvariga för sidan som får kolla så att informationen stämmer.
 
 ### Säkerhet
-- Maximum nr of failed login attempts before lockdown of ip _#issue 162_
-- In order to improve user securtiy add minimum length of password (Django 1.9) _#issue 161_
+- Maximum nr of failed login attempts before lockdown of ip _[#162](https://github.com/I-sektionen/i-portalen/issues/162)_
+- In order to improve user securtiy add minimum length of password (Django 1.9) _[#161](https://github.com/I-sektionen/i-portalen/issues/161)_
 
 ### Användarförslag
 Dessa förslag är idéer från användare som vi vill spara men som vi inte ser att vi inom en överskådlig framtid kommer genomföra. Issue nr är för att kunna öppna det gamla issuet när utveckling av idén påbörjas.
 
-- Flödesruta (för närliggande deadlines) som flyter i början av feeden _#issue 187_
-- Användare ska kunna ha förtur till vissa event _#issue 141_
+- Flödesruta (för närliggande deadlines) som flyter i början av feeden _[#187](https://github.com/I-sektionen/i-portalen/issues/187)_
+- Användare ska kunna ha förtur till vissa event _[#141](https://github.com/I-sektionen/i-portalen/issues/141)_
 
    Förslag till en funktion som kan läsa av om någon som anmäler sig ska ha förtur till ett event. T.ex. om casekursen har event som är uppdelade i 4 delar så vill de att de som har varit på tidigare moment i just den kursen ska ha förtur till nästkommande moment.
-- Rekrytering via i-portalen _#issue 266_
+- Rekrytering via i-portalen _[#266](https://github.com/I-sektionen/i-portalen/issues/266)_
    
    Utskott och föreningar skall kunna rekrytera tillsammans på en gemensam sida där man skall kunna annonsera och söka medlemmar
-- Instagramflöde på organisationssidor _#issue 267_
-- Exjobbsportal _#issue 411_
-- Påminnelsemail när event du är anmäld till närmar sig _#issue 410_
-- Stöd för fler språkighet _#issue 192_, _#issue 193_
+- Instagramflöde på organisationssidor _[#267](https://github.com/I-sektionen/i-portalen/issues/267)_
+- Exjobbsportal _[#411](https://github.com/I-sektionen/i-portalen/issues/411)_
+- Påminnelsemail när event du är anmäld till närmar sig _[#410](https://github.com/I-sektionen/i-portalen/issues/410)_
+- Stöd för fler språkighet _[#192](https://github.com/I-sektionen/i-portalen/issues/192)_, _[#193](https://github.com/I-sektionen/i-portalen/issues/193)_
