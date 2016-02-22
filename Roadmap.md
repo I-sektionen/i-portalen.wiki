@@ -34,6 +34,7 @@ Dessa förslag är idéer från användare som vi vill spara men som vi inte ser
 - Rekrytering via i-portalen _[#266](https://github.com/I-sektionen/i-portalen/issues/266)_
    
    Utskott och föreningar skall kunna rekrytera tillsammans på en gemensam sida där man skall kunna annonsera och söka medlemmar
+- Ha någon knapp/funktion som gör så att studie-relaterat material+kursutvärderingar blir mer synligt och lättillgängligt.
 - Instagramflöde på organisationssidor _[#267](https://github.com/I-sektionen/i-portalen/issues/267)_
 - Exjobbsportal _[#411](https://github.com/I-sektionen/i-portalen/issues/411)_
 - Påminnelsemail när event du är anmäld till närmar sig _[#410](https://github.com/I-sektionen/i-portalen/issues/410)_
