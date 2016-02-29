@@ -39,3 +39,4 @@ Dessa förslag är idéer från användare som vi vill spara men som vi inte ser
 - Exjobbsportal _[#411](https://github.com/I-sektionen/i-portalen/issues/411)_
 - Påminnelsemail när event du är anmäld till närmar sig _[#410](https://github.com/I-sektionen/i-portalen/issues/410)_
 - Stöd för fler språkighet _[#192](https://github.com/I-sektionen/i-portalen/issues/192)_, _[#193](https://github.com/I-sektionen/i-portalen/issues/193)_
+- Jobbportal, en sida där företag kan lägga upp annonser gällande lediga tjänster osv. Detta är dock något som kan innebära intäktsbortfall från den nuvarande annonseringen som bedrivs på i-portalen. Därför behöver NärU kontaktas för att detta byggs enligt en modell som tillåter annonsplatser/freemium/premium-tjänster. 
