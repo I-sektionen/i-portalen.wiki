@@ -1,6 +1,7 @@
 # Generellt
 Följ PEP8 (Dvs lyssna på alla varningar från Pycharm och lös dem)
 Undvik långa funktioner, försök bryta ner dem i kortare delfunktioner som kan återanvändas. (det behöver dock inte gå till överdrift)
+Vi håller inte så hårt på hur många tecken det får vara per rad så länge de hålls på en rimlig nivå.
 
 # Strängar
 ## Variabel i strängar
