@@ -21,6 +21,7 @@ Kör följande kommandon:
 ```Bash
 sudo apt-get update
 sudo apt-get install java-common openjdk-7-jdk sqlite3 git python-pip python3-pip npm nodejs-legacy libmysqlclient-dev -y
+sudo apt-get install libtiff5-dev libjpeg8-dev zlib1g-dev libfreetype6-dev liblcms2-dev libwebp-dev tcl8.6-dev tk8.6-dev python-tk -y
 sudo apt-get install mysql-server-5.6 -y
 sudo pip install virtualenvwrapper
 sudo pip3 install virtualenvwrapper
