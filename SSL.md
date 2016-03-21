@@ -16,7 +16,7 @@ cd letsencrypt
 ./letsencrypt-auto --agree-dev-preview -d www.i-portalen.se --server https://acme-v01.api.letsencrypt.org/directory -a manual auth -v --debug
 ```
 
-När du kört det kommandot kommer det att rassla förbi en massa text och du kommer att få en fråga där du ska svara ja.
+När du kört det kommandot kommer det att rassla förbi en massa text och du kommer att få 3 frågor, först anger du webmastermailen ifall man skulle behöva dra in certet, sen måste du acceptera avtalet och till sist kommer en fråga där du ska svara ja.
 > Are you OK with your IP being logged?
 
 När du tryckt YES så kommer du få ett meddelande som liknar detta:
