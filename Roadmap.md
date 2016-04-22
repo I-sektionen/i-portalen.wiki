@@ -40,3 +40,8 @@ Dessa förslag är idéer från användare som vi vill spara men som vi inte ser
 - Påminnelsemail när event du är anmäld till närmar sig _[#410](https://github.com/I-sektionen/i-portalen/issues/410)_
 - Stöd för fler språkighet _[#192](https://github.com/I-sektionen/i-portalen/issues/192)_, _[#193](https://github.com/I-sektionen/i-portalen/issues/193)_
 - Jobbportal, en sida där företag kan lägga upp annonser gällande lediga tjänster osv. Detta är dock något som kan innebära intäktsbortfall från den nuvarande annonseringen som bedrivs på i-portalen. Därför behöver NärU kontaktas för att detta byggs enligt en modell som tillåter annonsplatser/freemium/premium-tjänster. 
+
+- Införa möjlighet att ta betalt för events i samband med anmälan. Detta är någonting som skulle kunna användas för evenemang som t ex Integreras åreresa. 
+- Statistiktjänst - Utskott/föreningar skall kunna se hur deras inlägg har gått med simpel statistik. Statistik av särskilt intresse kan vara t ex hur många "unika" medlemmar som anmäler sig till en förenings evenemang. På detta sätt skulle man exempelvis kunna se hur många olika medlemmar som deltar på IFORMS events och inte bara hur många anmälningar dem har. 
+
+- En synlig knapp som hänvisar till information om studenternas välmående. En stor undersökning har gjorts och där kom det fram att studenternas psykiska välmående är lågt bland våra studenter. Därför pågår ett arbete med Arbetsmiljöombudet (AMO). Vi skulle kunna premiera detta med att visa upp detta på i-portalen. 
