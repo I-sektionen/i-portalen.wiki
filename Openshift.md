@@ -13,6 +13,13 @@ Rhc är ett kommandofönster verktyp (command line tool). Det vill säga det kan
     rhc ssh iportalen -l webmaster@i-portalen.se
     rhc ssh iportalen -l webmaster@island.liu.se 
 
+För att installera RHC (på Ubuntu):
+
+    sudo apt-get install rhc
+    rhc setup
+
+När man kör rhc setup som kommer man få göra lite inställningar samt logga in på Openshift. Tänk på att olika konton har olika instanser, men man kan byta inloggning med -l växeln som beskrivs ovan. Det går också att koppla upp sig mot IDA:s openshift server och mycket annat. 'RHC help'. Svarar på många frågor.  
+
 ## Miljövariabler
 I framförallt "iportalen_django/iportalen/settings.py" används miljövariabler. Dessa är variabler som är satta i systemet omkring. Tex lösenord till externa system sätts här, detta för att undvika att lösenord sprids via GIT. Även inställningar för olika instanser. Ett exempel är hur mail inte skickas från development instansen. Det variabler som är "våra" som bör sättas/ej sättas är:
 
