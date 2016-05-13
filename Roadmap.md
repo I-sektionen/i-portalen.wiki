@@ -45,3 +45,5 @@ Dessa förslag är idéer från användare som vi vill spara men som vi inte ser
 - Statistiktjänst - Utskott/föreningar skall kunna se hur deras inlägg har gått med simpel statistik. Statistik av särskilt intresse kan vara t ex hur många "unika" medlemmar som anmäler sig till en förenings evenemang. På detta sätt skulle man exempelvis kunna se hur många olika medlemmar som deltar på IFORMS events och inte bara hur många anmälningar dem har. 
 
 - En synlig knapp som hänvisar till information om studenternas välmående. En stor undersökning har gjorts och där kom det fram att studenternas psykiska välmående är lågt bland våra studenter. Därför pågår ett arbete med Arbetsmiljöombudet (AMO). Vi skulle kunna premiera detta med att visa upp detta på i-portalen. 
+
+- Införa möjlighet att lagra och erbjuda sektionens podcast "Ett glas vin" via i-portalen/s3 eller dyl och på detta sätt komma undan den kostnad som finns i nuläget för att lagra det på podomatic.
