@@ -44,7 +44,9 @@ Press ENTER to continue
 
 
 Innan du klickar ENTER så öppnar du https://www.i-portalen.se/admin/letsencrypt/letsencrypt/1/
-i Url fältet klistrar du in det som kommer efter .well-known/acme-challenge/ det vill säga o1RETI1T86n55DRPYdvyBNK5C5mzfvWk33Mhz5CyT_8 i exemplet. 
+
+I Url fältet klistrar du in det som kommer efter .well-known/acme-challenge/ det vill säga o1RETI1T86n55DRPYdvyBNK5C5mzfvWk33Mhz5CyT_8 i exemplet. 
+
 I Text fältet klistrar du in meddelandet du fick ifrån terminalen något liknande detta:
 o1RETI1T86n55DRPYdvyBNK5C5mzfvWk33Mhz5CyT_8.9XLxhvOMSe5oJg5pyG4qOOIJ_DJxMEG8O9PvmUGC6Zw
 
