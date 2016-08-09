@@ -43,14 +43,12 @@ Press ENTER to continue
 ```
 
 
-Innan du klickar ENTER så öppnar du repot och filen `i-portalen/wsgi/iportalen_django/iportalen/urls.py` 
-i den lägger du till eller ändrar raden som ser ut såhär så att adressen stämmer överens med meddelandet du fick i terminalen:
-`url(r'.well-known/acme-challenge/o1RETI1T86n55DRPYdvyBNK5C5mzfvWk33Mhz5CyT_8', TemplateView.as_view(template_name='acme.txt', content_type='text/plain'))`
+Innan du klickar ENTER så öppnar du https://www.i-portalen.se/admin/letsencrypt/letsencrypt/1/
+i Url fältet klistrar du in det som kommer efter .well-known/acme-challenge/ det vill säga o1RETI1T86n55DRPYdvyBNK5C5mzfvWk33Mhz5CyT_8 i exemplet. 
+I Text fältet klistrar du in meddelandet du fick ifrån terminalen något liknande detta:
+o1RETI1T86n55DRPYdvyBNK5C5mzfvWk33Mhz5CyT_8.9XLxhvOMSe5oJg5pyG4qOOIJ_DJxMEG8O9PvmUGC6Zw
 
-Sedan går du in i `i-portalen/wsgi/templates/acme.txt` och ser till att den enbart innehåller meddelandet du fick ifrån terminalen:
-`o1RETI1T86n55DRPYdvyBNK5C5mzfvWk33Mhz5CyT_8.9XLxhvOMSe5oJg5pyG4qOOIJ_DJxMEG8O9PvmUGC6Zw`
-
-Save -> commit -> push -> pull request to master -> merge -> deploy -> kolla att informationen stämmer genom att navigera till addressen: `http://www.i-portalen.se/.well-known/acme-challenge/o1RETI1T86n55DRPYdvyBNK5C5mzfvWk33Mhz5CyT_8`
+Spara och kolla att informationen stämmer genom att navigera till addressen: `http://www.i-portalen.se/.well-known/acme-challenge/o1RETI1T86n55DRPYdvyBNK5C5mzfvWk33Mhz5CyT_8`
 
 När detta fungerar så trycker du ENTER i terminalen och ett nytt certifikat skapas.
 Du kan sedan kopiera dem till en mapp där du har läs och skrivrättigheter
