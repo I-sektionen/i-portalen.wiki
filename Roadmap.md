@@ -20,6 +20,10 @@ Datautbyte med servern (login, hämta artiklar, event) borde ske asynkront för 
 ##### Sammanfatting
 När en sida varit oredigerad en längre tid bör ett mail skickas ut till den ansvariga för sidan som får kolla så att informationen stämmer.
 
+#### Fixa en mer komplett kalendervy
+
+
+
 ### Säkerhet
 - Maximum nr of failed login attempts before lockdown of ip _[#162](https://github.com/I-sektionen/i-portalen/issues/162)_
 - In order to improve user securtiy add minimum length of password (Django 1.9) _[#161](https://github.com/I-sektionen/i-portalen/issues/161)_
