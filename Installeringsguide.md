@@ -8,7 +8,7 @@
   - [Installera beroenden till miljön](#installera-beroenden-till-milj-n)
   - [Konfigurera din lokala databas](#konfigurera-din-lokala-databas)
   - [Ställ in Pycharm](#st-ll-in-pycharm)
-- [Sätt upp miljö på Mac](#satt-upp-utvecklingsmilj-p-mac)
+- [Sätt upp miljö på Mac](#s-tt-upp-utvecklingsmilj-p-mac)
 - [Pycharm tips](#pycharm-tips)
 - [Länkar](#l-nkar)
   
@@ -177,10 +177,6 @@ GRANT ALL PRIVILEGES ON test_django_iportalen.* TO <namn>@localhost;
     ```python manage.py createsuperuser```
     Följ instruktionerna. 
     
-
-
-
-
 
 
 
