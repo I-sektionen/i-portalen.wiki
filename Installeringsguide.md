@@ -126,15 +126,63 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 ### Installera python 3
 `` brew install python3 ``
 ### Ladda ner Pycharm
-Följ instruktionerna ovan
+ 1. Skapa studentkonto och ladda ner Pycharm från: https://www.jetbrains.com/student/
+  1. Extrahera mappen på valfritt ställe förslagsvis i en mapp "program" i hemmappen
+  1. Navigera till mappen bin i pycharm och kopiera sökvägen.
+  1. Öppna __.bash_aliases__ förslagsvis i terminalen med `nano .bash_aliases`. och klistra in följande, glöm inte att ändra sökvägen till pycharm om ni sparat den någon annan stans: `alias pycharm='sh ~/program/pycharm/bin/pycharm.sh'`  
 
 ### Klona ner projektet
-Följ instruktionerna ovan
+1. Skapa en mapp: `mkdir ~/repos`
+1. Navigera in i mappen: `cd ~/repos`
+1. Klona projektet*: `git clone https://github.com/I-sektionen/i-portalen.git`
+  *Fungerar det inte har du förmodligen inte lagt in din sshnyckel:
+     1. `ssh-keygen -t rsa -C "$your_email"`
+     2. `cat ~/.ssh/id_rsa.pub`
+     3. Kopiera nyckeln och klistra in här: https://github.com/settings/ssh
+1. Checka ut lämplig branch ex. `git checkout development`
+
 
 ### Konfigurera din lokala databas
 1. I terminalen skriv ``brew install mysql``
 2. Start din mysql server genom att skriva ``mysqld`` i terminalen. Detta fönster går nu att stänga, trots att den klagar på att process ska stängas. (Du kommer att behöva starta din mysql server med ``mysqld`` varje gång du har startat om din dator)
-3. Följ sedan instruktionerna ovan.
+3. Följ sedan instruktionerna för ubuntu.
+
+**-Instruktioner för Ubuntu** (_bör tas med en nypa salt och en näve påhittighet_)
+
+1.  Starta mysql i en terminal: `mysql -u root -p`
+2.  Skriv in ditt lösenord och logga in.
+3.  Skapa databasen: `CREATE DATABASE django_iportalen CHARACTER SET UTF8;`
+4.  Skapa en mysql användare med rätt behörigheter:
+```
+CREATE USER '<namn>'@'localhost' IDENTIFIED BY '<lösenord>';
+GRANT ALL PRIVILEGES ON django_iportalen.* TO <namn>@localhost;
+GRANT ALL PRIVILEGES ON test_django_iportalen.* TO <namn>@localhost;
+```
+*OBS: <namn> och <lösenord> som står i koden ovan måste bytas ut till något godtyckligt. Dock utan mellanslag i namn eller lösenord!
+
+5.  Kopiera filen `i-portalen/wsgi/iportalen_django/iportalen/mysql_credentials.example` och spara den nya som `i-portalen/wsgi/iportalen_django/iportalen/mysql_credentials`
+    Skriv in valt namn och lösenord (alltså <namn> och <lösenord> ovan) i den nya filen och se till att ta bort det som är skrivet så att filen blir på formen:
+    ```
+    host localhost
+    port 3306
+    user django_iportalen
+    password top_secret_password
+    ```
+
+6.  Migrera din databas. Hitta filen manage.py. Se därefter till att ha aktiverat din python miljö i terminalen du arbetar i (`workon i-portalen`). Skriv sedan:
+    ```python managey.py migrate```
+    Då skapas alla tabeller och relationer i databasen.
+
+7.  Om du vill kan du skapa en superanvändare på din lokala miljö:
+    ```python manage.py createsuperuser```
+    Följ instruktionerna. 
+    
+
+
+
+
+
+
 
 ### Skapa virtuell miljö
 1. Starta Pycharm och öppna projektet (repot) genom ``File > Open``
@@ -144,6 +192,26 @@ Följ instruktionerna ovan
 5. Ge miljön ett namn tex. `` iportalen_virtualEnv `` och väl `` base interpreter `` till `` python 3.x ``
 6. När det är klart: se till att `` pip `` och `` setuptools `` finns med i din interpreter
 7. Öppna valfri fil i projektet, t.ex. setup.py och tryck på "Install Requirments" som kommer upp som en gul popup
+
+**-Kompletera även med instruktionerna för Ubuntu**
+
+1. Starta pycharm med `pycharm` från terminalen.
+1. Öppna i-portalen projektet.
+1. Öppna settings, __File->Settings...__
+1. Under __>Project: i-portalen__ klickar du på __Project interpreter__ och sedan på kugghjulet i högra hörnet och väljer __Add Local__ i sökfältet klistrar ni in `~/.envs/i-portalen/bin/python` om den inte hittar så får du navigera till `/home/användarnamn/.envs/i-portalen/bin/` och klicka på `python` själv.
+1. Klicka sedan på __>Languages & Frameworks__ i vänster menyn och sedan på django.
+1. Kryssa i __Enable Django Support__ och fyll i följande:
+  * Django project root: `~repos/i-portalen/wsgi/iportalen_django`
+  * Settings: `iportalen/settings.py`
+  * Manage script: `manage.py`
+1. Klicka sedan på OK.
+1. Starta Django-servern med `Ctrl + Alt + R` och skriv `runserver`
+1. __Happy coding__
+
+TODO: Updatera ovan, test måste köras med `option:` ``-t ..`` 
+
+
+
 
 ### Om mysqlclient inte går att installer och den klagar på att den inte hittar mysql_config
 1. Starta terminalen och skriv ``which mysql_config``, du borde få ut något som är typ ``/usr/local/bin/mysql_config``, skriv då ner detta utan mysql_config, så i detta fall spara ``/usr/local/bin``
