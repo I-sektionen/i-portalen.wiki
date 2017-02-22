@@ -25,6 +25,7 @@ Vi förutsätter att all utveckling sker i ett Unixbaserat operativsystem typ Ub
   * [Domäner](https://github.com/I-sektionen/i-portalen/wiki/Domäner)
   * [Openshift](https://github.com/I-sektionen/i-portalen/wiki/Openshift)
   * [Jenkins](https://github.com/I-sektionen/i-portalen/wiki/Jenkins)
+
 Detta är ju lite löskopplat från I-portalen repot och utvecklingen men det får vara här ändå.
 __SSL certifikatet__ måste uppdateras enligt [guiden](https://github.com/I-sektionen/i-portalen/wiki/SSL) senast var __3:e månad__, satsa på att göra det vartannan månad för lite marginal.
 
