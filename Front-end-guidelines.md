@@ -21,3 +21,7 @@ Exempel.
 Bra skit vi använder för att få finfina icons! 
 
 http://fontawesome.io/icons/
+
+Här finns massa saker man mer eller mindre kan klippa och klistra lite med!
+
+http://bourbon.io/
