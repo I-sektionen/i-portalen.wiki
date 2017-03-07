@@ -16,3 +16,8 @@ Exempel.
            <a href="####" class="button-group-item">Glömt lösenord?</a>
         </label>
     </div>
+
+## Tips och trix
+Bra skit vi använder för att få finfina icons! 
+
+http://fontawesome.io/icons/
