@@ -250,6 +250,34 @@ Lägg där till ``PATH="$PATH:/usr/local/bin/"`` innan ``export PATH``. Spara fi
 ## Pycharm tips
 * Istället för att använda __Git__ terminalen kan man i menyn under __VCS->Git__ använda det inbyggda stödet i Pycharm.
 
+
+Jag har ett tips till er som precis som jag har lite svårt att komma ihåg att lägga till migrationerna i git:
+* I PyCharm klickar ni på Settings/Preferences
+* I menyn till vänster klickar ni på Tools > File Watchers
+* Klicka på det gröna krysset i höger hörn och välj <custom>.
+Name: ```Migrations```
+File type: ```Python```
+* Klicka på de 3 prickarna bredvid Scope
+* I det nya fönstret klickar ni på det gröna pluset i vänster hörn.
+* Välj Local
+* Döp den till migrations
+* I Patterns fältet skriver ni följande
+```file[i-portalen]:wsgi/iportalen_django/*/migrations/*```
+* Klicka OK
+* Se till att det står migrations i Scope nu.
+* I programrutan skriver du:
+```git```
+* i argumentsrutan skriver du:
+```add $FilePathRelativeToProjectRoot$```
+* Klicka på Other Options
+* I rutan Working directory skriver du:
+```$ProjectFileDir$```
+* Klicka sedan på OK
+* Se till att Migrations är i kryssat i listan med file watchers.
+
+Nu kommer pycharm automatiskt lägga till alla pythonfiler som skapas i migrations mapparna i git.
+
+
 Resten löser sig på vägen.
 
 
