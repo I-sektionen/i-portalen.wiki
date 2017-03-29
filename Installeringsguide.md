@@ -255,23 +255,27 @@ Jag har ett tips till er som precis som jag har lite svårt att komma ihåg att 
 * I PyCharm klickar ni på Settings/Preferences
 * I menyn till vänster klickar ni på Tools > File Watchers
 * Klicka på det gröna krysset i höger hörn och välj <custom>.
-Name: ```Migrations```
-File type: ```Python```
+  Name: `Migrations`
+  File type: `Python`
 * Klicka på de 3 prickarna bredvid Scope
 * I det nya fönstret klickar ni på det gröna pluset i vänster hörn.
 * Välj Local
 * Döp den till migrations
-* I Patterns fältet skriver ni följande
-```file[i-portalen]:wsgi/iportalen_django/*/migrations/*```
+* I Patterns fältet skriver du följande:
+   
+   ```file[i-portalen]:wsgi/iportalen_django/*/migrations/*```
 * Klicka OK
 * Se till att det står migrations i Scope nu.
 * I programrutan skriver du:
-```git```
+
+   ```git```
 * i argumentsrutan skriver du:
-```add $FilePathRelativeToProjectRoot$```
+
+   ```add $FilePathRelativeToProjectRoot$```
 * Klicka på Other Options
 * I rutan Working directory skriver du:
-```$ProjectFileDir$```
+
+   ```$ProjectFileDir$```
 * Klicka sedan på OK
 * Se till att Migrations är i kryssat i listan med file watchers.
 
