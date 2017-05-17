@@ -57,6 +57,10 @@ Du kan sedan kopiera dem till en mapp där du har läs och skrivrättigheter
 ```
 cd ..
 sudo cp /etc/letsencrypt/archive/www.i-portalen.se . -R
+
+För MacOS användare:
+sudo su
+sudo cp -R /private/etc/letsencrypt/archive/www.i-portalen.se/ /Users/_username_/_valfriMapp_
 ```
 
 Navigera sedan till https://openshift.redhat.com/app/login och logga in med de hemliga inloggen som finns på driven.
