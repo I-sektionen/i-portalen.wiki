@@ -248,6 +248,9 @@ Lägg där till ``PATH="$PATH:/usr/local/bin/"`` innan ``export PATH``. Spara fi
     * Working directory: `` /Users/<user>/repos/i-portalen/iportalen ``
 7. Klicka på `` Play `` för att kolla om allt fungerar
 
+## Sätt upp en utvecklingsmiljö Windows 10
+
+
 ## Pycharm tips
 * Istället för att använda __Git__ terminalen kan man i menyn under __VCS->Git__ använda det inbyggda stödet i Pycharm.
 
