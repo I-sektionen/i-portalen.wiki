@@ -9,6 +9,7 @@
   - [Konfigurera din lokala databas](#konfigurera-din-lokala-databas)
   - [Ställ in Pycharm](#st-ll-in-pycharm)
 - [Sätt upp miljö på Mac](#s-tt-upp-utvecklingsmilj-p-mac)
+- [Sätt upp miljö på Windows 10](#s-tt-upp-utvecklingsmilj-p-windows)
 - [Pycharm tips](#pycharm-tips)
 - [Länkar](#l-nkar)
   
