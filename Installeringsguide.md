@@ -251,18 +251,18 @@ Lägg där till ``PATH="$PATH:/usr/local/bin/"`` innan ``export PATH``. Spara fi
 ## Sätt upp en utvecklingsmiljö Windows 10
 ### Installera beroenden 
 
-  1. Installera Git for Windows: https://git-scm.com/download
+1. Installera Git for Windows: https://git-scm.com/download
     - Rekommenderat att välja "Use git from CMD" vid val
     - Välj förvalda inställningar i övrigt
-  1. Installera Python: https://www.python.org/downloads/windows/
+1. Installera Python: https://www.python.org/downloads/windows/
     - Välj senaste versionen av Python 3
     - Välj "Executable installer"
     - Välj x86-64 om din processor matchar den beskrivna typen, välj x86 annars. Välj x86 om du är osäker.
-  1. Installera MySQL: https://dev.mysql.com/downloads/windows/installer/5.7.html
+1. Installera MySQL: https://dev.mysql.com/downloads/windows/installer/5.7.html
     - Välj mysql-installer-community
     - Det räcker att installer MySQL server
     - Välj development machine vid installation
-  1. [Front end] Installera NodeJS: https://nodejs.org/en/
+1. [Front end] Installera NodeJS: https://nodejs.org/en/
     - Välj rekommenderade inställningar
 
 ### Installera Pycharm
