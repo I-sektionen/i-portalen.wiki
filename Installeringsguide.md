@@ -290,7 +290,7 @@ Använd sedan `workon i-portalen` för att öppna miljön och `deactivate` för 
 1. Navigera in i mappen med GIT Bash eller CMD
     - I CMD och Bash navigerar du framåt med `cd <Mappnamn>`
     - CMD navigerar bakåt med `cd ..\` , Bash med `cd ../`
-    - CMD startas som standard i `system32`, så det blir det alltså `cd ..\\..\Användare\<din användare>\Repos
+    - CMD startas som standard i `system32`, så det blir det alltså `cd ..\\..\Användare\<din användare>\Repos`
     - Git BASH startar som standard i <din användare>, kommandot blir alltså `cd Repos`
 1. Klona projektet*: `git clone https://github.com/I-sektionen/i-portalen.git`
   *Fungerar det inte har du förmodligen inte lagt in din sshnyckel:
