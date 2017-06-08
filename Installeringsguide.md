@@ -277,9 +277,11 @@ Lägg där till ``PATH="$PATH:/usr/local/bin/"`` innan ``export PATH``. Spara fi
 
 1. Starta Command Prompt (CMD) som administratör
 2. Installera virtuella miljön med följande kommandon:
-```pip install virtualenvwrapper
+```
+pip install virtualenvwrapper
 pip3 install virtualenvwrapper
-mkvirtualenv i-portalen```
+mkvirtualenv i-portalen
+```
   
 Använd sedan `workon i-portalen` för att öppna miljön och `deactivate` för att stänga den.
 
