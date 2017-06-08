@@ -263,6 +263,7 @@ Lägg där till ``PATH="$PATH:/usr/local/bin/"`` innan ``export PATH``. Spara fi
     - Det räcker att installer MySQL server
     - Välj development machine vid installation
 1. [Front end] Installera NodeJS: https://nodejs.org/en/
+    - Ladda ner den rekommenderade versionen
     - Välj rekommenderade inställningar
 
 ### Installera Pycharm
@@ -273,7 +274,11 @@ Lägg där till ``PATH="$PATH:/usr/local/bin/"`` innan ``export PATH``. Spara fi
 
 ### Skapa en virtuel miljö
 
-Skapa en virtualenv med: `mkvirtualenv --python=/usr/bin/python3 i-portalen`
+1. Starta Command Prompt (CMD) som administratör
+2. Installera virtuella miljön med följande kommandon:
+'''pip install virtualenvwrapper
+pip3 install virtualenvwrapper
+mkvirtualenv i-portalen'''
   
 Använd sedan `workon i-portalen` för att öppna miljön och `deactivate` för att stänga den.
 
