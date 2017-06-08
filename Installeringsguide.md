@@ -262,6 +262,7 @@ Lägg där till ``PATH="$PATH:/usr/local/bin/"`` innan ``export PATH``. Spara fi
     - Välj mysql-installer-community
     - Det räcker att installer MySQL server
     - Välj development machine vid installation
+    - Spara lösenordet, det används varje gång du startar MySQL
 1. [Front end] Installera NodeJS: https://nodejs.org/en/
     - Ladda ner den rekommenderade versionen
     - Välj rekommenderade inställningar
@@ -276,15 +277,18 @@ Lägg där till ``PATH="$PATH:/usr/local/bin/"`` innan ``export PATH``. Spara fi
 
 1. Starta Command Prompt (CMD) som administratör
 2. Installera virtuella miljön med följande kommandon:
-'''pip install virtualenvwrapper
+```pip install virtualenvwrapper
 pip3 install virtualenvwrapper
-mkvirtualenv i-portalen'''
+mkvirtualenv i-portalen```
   
 Använd sedan `workon i-portalen` för att öppna miljön och `deactivate` för att stänga den.
 
 ### Klona ner gitprojektet
-1. Skapa en mapp: `mkdir ~/repos`
-1. Navigera in i mappen: `cd ~/repos`
+1. Skapa mappen \Repos i: C:\Användare\<din användare>\Repos
+1. Navigera in i mappen med GIT Bash eller CMD
+    - I CMD och Bash navigerar du framåt med `cd <Mappnamn>`. CMD navigerar bakåt med `cd ..\`, Bash med `cd ../`
+    - CMD startas som standard i `system32`, så det blir det alltså `cd ..\..\Användare\<din användare>\Repos
+    - Git BASH startar som standard i <din användare>, kommandot blir alltså `cd Repos`
 1. Klona projektet*: `git clone https://github.com/I-sektionen/i-portalen.git`
   *Fungerar det inte har du förmodligen inte lagt in din sshnyckel:
      1. `ssh-keygen -t rsa -C "$your_email"`
@@ -293,14 +297,15 @@ Använd sedan `workon i-portalen` för att öppna miljön och `deactivate` för 
 1. Checka ut lämplig branch ex. `git checkout development`
 
 ### Installera beroenden till miljön
+Starta CMD som administratör
 ```
 workon i-portalen
-cd ~/repos/i-portalen/
+cd ..\..\Användare\<din användare>\Repos\i-portalen
 pip install -r requirements.txt
 ```
 
 ### Konfigurera din lokala databas
-1.  Starta mysql i en terminal: `mysql -u root -p`
+1.  Starta programmet MySQL Command Line Client
 2.  Skriv in ditt lösenord och logga in.
 3.  Skapa databasen: `CREATE DATABASE django_iportalen CHARACTER SET UTF8;`
 4.  Skapa en mysql användare med rätt behörigheter:
@@ -309,19 +314,19 @@ CREATE USER '<namn>'@'localhost' IDENTIFIED BY '<lösenord>';
 GRANT ALL PRIVILEGES ON django_iportalen.* TO <namn>@localhost;
 GRANT ALL PRIVILEGES ON test_django_iportalen.* TO <namn>@localhost;
 ```
-*OBS: <namn> och <lösenord> som står i koden ovan måste bytas ut till något godtyckligt. Dock utan mellanslag i namn eller lösenord!
+OBS: <namn> och <lösenord> som står i koden ovan måste bytas ut till något godtyckligt. Dock utan mellanslag i namn eller lösenord!
 
 5.  Kopiera filen `i-portalen/wsgi/iportalen_django/iportalen/mysql_credentials.example` och spara den nya som `i-portalen/wsgi/iportalen_django/iportalen/mysql_credentials`
     Skriv in valt namn och lösenord (alltså <namn> och <lösenord> ovan) i den nya filen och se till att ta bort det som är skrivet så att filen blir på formen:
     ```
     host localhost
     port 3306
-    user django_iportalen
-    password top_secret_password
+    user <namn>
+    password <lösenord>
     ```
 
-6.  Migrera din databas. Hitta filen manage.py. Se därefter till att ha aktiverat din python miljö i terminalen du arbetar i (`workon i-portalen`). Skriv sedan:
-    ```python managey.py migrate```
+6.  Migrera din databas. Navigera till i-portalen\wsgi\iportalen_django där filen manage.py finns. Se därefter till att ha aktiverat din python miljö i terminalen du arbetar i (`workon i-portalen`). Skriv sedan:
+    ```python manage.py migrate```
     Då skapas alla tabeller och relationer i databasen.
 
 7.  Om du vill kan du skapa en superanvändare på din lokala miljö:
@@ -330,14 +335,14 @@ GRANT ALL PRIVILEGES ON test_django_iportalen.* TO <namn>@localhost;
     
 
 ### Ställ in Pycharm
-1. Starta pycharm med `pycharm` från terminalen.
+1. Starta pycharm.
 1. Öppna i-portalen projektet.
 1. Öppna settings, __File->Settings...__
-1. Under __>Project: i-portalen__ klickar du på __Project interpreter__ och sedan på kugghjulet i högra hörnet och väljer __Add Local__ i sökfältet klistrar ni in `~/.envs/i-portalen/bin/python` om den inte hittar så får du navigera till `/home/användarnamn/.envs/i-portalen/bin/` och klicka på `python` själv.
+1. Under __>Project: i-portalen__ klickar du på __Project interpreter__ och sedan på kugghjulet i högra hörnet och väljer __Add Local__ i sökfältet. Navigera till C:\Användare\<din användare>\Envs\i-portalen\Scripts och välj `python.exe`
 1. Klicka sedan på __>Languages & Frameworks__ i vänster menyn och sedan på django.
 1. Kryssa i __Enable Django Support__ och fyll i följande:
-  * Django project root: `~repos/i-portalen/wsgi/iportalen_django`
-  * Settings: `iportalen/settings.py`
+  * Django project root: `~repos\i-portalen\wsgi\iportalen_django`
+  * Settings: `iportalen\settings.py`
   * Manage script: `manage.py`
 1. Klicka sedan på OK.
 1. Starta Django-servern med `Ctrl + Alt + R` och skriv `runserver`
