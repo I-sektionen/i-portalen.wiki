@@ -87,7 +87,7 @@ Upprepa samma process med isektionen.se:
 ```
 cd letsencrypt
 ./letsencrypt-auto --agree-dev-preview -d www.isektionen.se --server https://acme-v01.api.letsencrypt.org/directory -a manual auth -v --debug
-/*_(https://www.isektionen.se/admin/letsencrypt/letsencrypt/1/)_*/
+/*(https://www.isektionen.se/admin/letsencrypt/letsencrypt/1/)*/
 cd ..
 sudo cp /etc/letsencrypt/archive/www.isektionen.se . -R
 ```
