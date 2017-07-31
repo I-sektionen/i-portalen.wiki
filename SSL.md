@@ -58,6 +58,8 @@ Du kan sedan kopiera dem till en mapp där du har läs och skrivrättigheter
 cd ..
 sudo cp /etc/letsencrypt/archive/www.i-portalen.se . -R
 
+***
+
 För MacOS användare:
 sudo su
 sudo cp -R /private/etc/letsencrypt/archive/www.i-portalen.se/ /Users/_username_/_valfriMapp_
@@ -85,6 +87,7 @@ Upprepa samma process med isektionen.se:
 ```
 cd letsencrypt
 ./letsencrypt-auto --agree-dev-preview -d www.isektionen.se --server https://acme-v01.api.letsencrypt.org/directory -a manual auth -v --debug
+/*_(https://www.isektionen.se/admin/letsencrypt/letsencrypt/1/)_*/
 cd ..
 sudo cp /etc/letsencrypt/archive/www.isektionen.se . -R
 ```
