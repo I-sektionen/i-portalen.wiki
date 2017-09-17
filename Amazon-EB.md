@@ -78,3 +78,5 @@ Välj sedan `Deploy/Dockerrun.aws.json` från repot skriv in det nya versionsnum
 ## SSL
 Följ anvisningarna för SSL certifikats genereringen i Wikin, uppdatera sedan certifikaten i [Amazon acm](https://eu-central-1.console.aws.amazon.com/acm/home?region=eu-central-1#/).
 
+## Skalning
+Klicka på applikationen i Elastic Beanstalk, klicka sedan på Configuration i vänsterkanten, klicka därefter på kugghjulet på scaling rutan. Där klickar du på Auto scaling för att få upp inställningar om min och max antal instanser.
