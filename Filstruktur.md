@@ -7,10 +7,10 @@ Det är inte helt lätt att förstå var en kan hitta viktiga/relevanta filer so
     ├── sass/
     ├── wsgi/
     └── *          //flera filer
-Här ligger främst configurationsfiler. Enda filer som ni behöver hålla koll på här är "requirements.txt" som används i installationen av utvecklingsmiljön.
+Här ligger främst configurationsfiler. Den enda filen som ni behöver hålla koll på här är "requirements.txt" som används i installationen av utvecklingsmiljön.
 
     i-portalen/Deploy/*
-Innehåller filer som Docker behöver för att deploy sidan. 
+Innehåller filer som Docker behöver för att deploy:a sidan. 
 
     i-portalen/sass/*
 Innehåller configurationsfiler för sass. Bör ni inte behöva röra.
