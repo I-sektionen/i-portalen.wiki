@@ -59,3 +59,14 @@ Innehåller statiska .html filer som importeras till många sidor. Några viktig
     ├── webgroup/                    Vår "hemliga" undersida.
     ├── manage.py                    Låter dig testa sidan lokalt och fippla med databasen etc.
     └── *                            Några oviktiga configurationsfiler. 
+
+***
+
+## Generell uppbyggnad av en modul
+Modulerna som kan finnas under *i-portalen/wsgi/iportalen_django/\** innehåller en hel del filer. Särskilt de mer omfattande sådana. Några filer som kan vara bra att förstå är:
+    models.py
+Denna filen styr tabellstrukturen i databasen för den aktuella modulen. Notera att ändringar till denna fil måste tillämpas i "manage.py" filen och den resulterande "migrations/*" filen måste läggas till i git push:en. Ifall du inte förstår vad detta innebär, be gärna om hjälp! 
+    urls.py
+Definierar alla url:er som hör till denna modul. Nya sidor kan läggas till i denna fil ifall du har skrivit en ny vy i ...
+    views.py
+som definierar själva sidinnehållet (som körs på servern). Denna har även en html template som ofta ligger i en mapp som heter "templates" eller något liknande.
