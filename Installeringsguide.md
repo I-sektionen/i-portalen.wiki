@@ -49,12 +49,17 @@ Stäng terminalen och öppna en ny när du sparat det för att läsa in ändring
 
 Skapa en virtualenv med: `mkvirtualenv --python=/usr/bin/python3 i-portalen`
   
+OBS: _Ska du jobba med I-sektionen byter du namn på din virtuella miljö till 'isektionen'_
+
 Använd sedan `workon i-portalen` för att öppna miljön och `deactivate` för att stänga den.
 
 ### Klona ner gitprojektet
 1. Skapa en mapp: `mkdir ~/repos`
 1. Navigera in i mappen: `cd ~/repos`
 1. Klona projektet*: `git clone https://github.com/I-sektionen/i-portalen.git`
+
+OBS: _Ska du jobba med I-sektionen klonar du istället ned isektionen.git_
+
   *Fungerar det inte har du förmodligen inte lagt in din sshnyckel:
      1. `ssh-keygen -t rsa -C "$your_email"`
      2. `cat ~/.ssh/id_rsa.pub`
@@ -136,6 +141,9 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 1. Skapa en mapp: `mkdir ~/repos`
 1. Navigera in i mappen: `cd ~/repos`
 1. Klona projektet*: `git clone https://github.com/I-sektionen/i-portalen.git`
+
+OBS: _Ska du jobba med I-sektionen klonar du istället ned isektionen.git_
+
   *Fungerar det inte har du förmodligen inte lagt in din sshnyckel:
      1. `ssh-keygen -t rsa -C "$your_email"`
      2. `cat ~/.ssh/id_rsa.pub`
@@ -293,6 +301,7 @@ Använd sedan `workon i-portalen` för att öppna miljön och `deactivate` för 
     - CMD startas som standard i `system32`, så det blir det alltså `cd ..\..\Användare\<din användare>\Repos`
     - Git BASH startar som standard i <din användare>, kommandot blir alltså `cd Repos`
 1. Klona projektet*: `git clone https://github.com/I-sektionen/i-portalen.git`
+   OBS: _Ska du jobba med I-sektionen klonar du istället ned isektionen.git_
   *Fungerar det inte har du förmodligen inte lagt in din sshnyckel:
      1. `ssh-keygen -t rsa -C "$your_email"`
      2. `cat ~/.ssh/id_rsa.pub`
