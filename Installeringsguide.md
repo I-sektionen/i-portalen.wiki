@@ -14,7 +14,7 @@
 - [Länkar](#l-nkar)
   
  
-## Sätt upp utvecklingsmiljön (Ubuntu 14.04)
+# Sätt upp utvecklingsmiljön (Ubuntu 14.04)
 ### Installera beroenden 
 
 Kör följande kommandon:
@@ -119,7 +119,7 @@ GRANT ALL PRIVILEGES ON test_django_iportalen.* TO <namn>@localhost;
 
 TODO: Updatera ovan, test måste köras med `option:` ``-t ..`` 
 
-## Sätt upp utvecklingsmiljö på Mac
+# Sätt upp utvecklingsmiljö på Mac
 
 ### Installera homebrew
 1. Ladda ner homebrew genom att köra följande rad i terminalen  
@@ -166,7 +166,7 @@ CREATE USER '<namn>'@'localhost' IDENTIFIED BY '<lösenord>';
 GRANT ALL PRIVILEGES ON django_iportalen.* TO <namn>@localhost;
 GRANT ALL PRIVILEGES ON test_django_iportalen.* TO <namn>@localhost;
 ```
-*OBS: <namn> och <lösenord> som står i koden ovan måste bytas ut till något godtyckligt. Dock utan mellanslag i namn eller lösenord! Ifall du ska arbeta med isektionen: django_isektionen istället för django_iportalen.
+*OBS: _<namn>_ och _<lösenord>_ som står i koden ovan måste bytas ut till något godtyckligt. Dock utan mellanslag i namn eller lösenord! Ifall du ska arbeta med isektionen: django_isektionen istället för django_iportalen.*
 
 5.  Kopiera filen `i-portalen/wsgi/iportalen_django/iportalen/mysql_credentials.example` och spara den nya som `i-portalen/wsgi/iportalen_django/iportalen/mysql_credentials`. Se till att filen inte har någon ".XXXX" ändelse (t.ex. ".txt"), då funkar det inte.
     Skriv in valt namn och lösenord (alltså <namn> och <lösenord> ovan) i den nya filen och se till att ta bort det som är skrivet så att filen blir på formen:
@@ -177,7 +177,6 @@ GRANT ALL PRIVILEGES ON test_django_iportalen.* TO <namn>@localhost;
     password top_secret_password
     ```
 
-
 ### Skapa virtuell miljö
 1. Öppna ``Preferences ⌘, `` för Pycharm
 2. Välj `` Project [namn på repot] -> Project interpreters ``
@@ -187,7 +186,6 @@ GRANT ALL PRIVILEGES ON test_django_iportalen.* TO <namn>@localhost;
 6. Öppna valfri fil i projektet, t.ex. setup.py och tryck på "Install Requirments" som kommer upp som en gul popup
 
 ### Configurera django och fixa en lokal server
-
 1. Öppna `` Preferences ⌘, `` för Pycharm
 2. Välj `` languages and framwork ``
 3. Välj Django och välj följande inställningar. Avsluta med OK:
@@ -231,7 +229,7 @@ Lägg där till ``PATH="$PATH:/usr/local/bin/"`` innan ``export PATH``. Spara fi
 
 8. Dubbelkolla i PyCharm att din virtuella miljö nu har ``mysqlclient`` installerat
 
-## Sätt upp en utvecklingsmiljö Windows 10
+# Sätt upp en utvecklingsmiljö Windows 10
 ### Installera beroenden 
 
 1. Installera Git for Windows: https://git-scm.com/download
@@ -381,4 +379,3 @@ Javascript, css och annat statiskt innehåll kan läggas till genom att i appen 
 ## Länkar
 * Rekommenderad Django tutorial: https://docs.djangoproject.com/en/1.8/intro/install/
 * Cheat Sheet: http://www.mercurytide.co.uk/media/resources/django-cheat-sheet-a4.pdf
- 
