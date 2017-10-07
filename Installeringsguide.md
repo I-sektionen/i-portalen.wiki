@@ -145,9 +145,9 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 
 OBS: _Ska du jobba med I-sektionen klonar du istället ned isektionen.git_
 
-  *Fungerar det inte har du förmodligen inte lagt in din sshnyckel:
-     1. Hitta din publika nyckel
-     2. Kopiera nyckeln och klistra in här: https://github.com/settings/ssh
+_Fungerar det inte har du förmodligen inte lagt in din sshnyckel:_
+1. Hitta din publika nyckel
+1. Kopiera nyckeln och klistra in här: https://github.com/settings/ssh
 
 ### Konfigurera din lokala databas
 1. I terminalen skriv ``brew install mysql``
@@ -166,7 +166,7 @@ CREATE USER '<namn>'@'localhost' IDENTIFIED BY '<lösenord>';
 GRANT ALL PRIVILEGES ON django_iportalen.* TO <namn>@localhost;
 GRANT ALL PRIVILEGES ON test_django_iportalen.* TO <namn>@localhost;
 ```
-*OBS: _<namn>_ och _<lösenord>_ som står i koden ovan måste bytas ut till något godtyckligt. Dock utan mellanslag i namn eller lösenord! Ifall du ska arbeta med isektionen: django_isektionen istället för django_iportalen.*
+OBS: __<namn>__ och __<lösenord>__ som står i koden ovan måste bytas ut till något godtyckligt. Dock utan mellanslag i namn eller lösenord! Ifall du ska arbeta med isektionen: __django_isektionen__ istället för __django_iportalen__.
 
 5.  Kopiera filen `i-portalen/wsgi/iportalen_django/iportalen/mysql_credentials.example` och spara den nya som `i-portalen/wsgi/iportalen_django/iportalen/mysql_credentials`. Se till att filen inte har någon ".XXXX" ändelse (t.ex. ".txt"), då funkar det inte.
     Skriv in valt namn och lösenord (alltså <namn> och <lösenord> ovan) i den nya filen och se till att ta bort det som är skrivet så att filen blir på formen:
