@@ -230,6 +230,7 @@ Lägg där till ``PATH="$PATH:/usr/local/bin/"`` innan ``export PATH``. Spara fi
 8. Dubbelkolla i PyCharm att din virtuella miljö nu har ``mysqlclient`` installerat
 
 # Sätt upp en utvecklingsmiljö Windows 10
+
 ### Installera beroenden 
 
 1. Installera Git for Windows: https://git-scm.com/download
@@ -247,6 +248,10 @@ Lägg där till ``PATH="$PATH:/usr/local/bin/"`` innan ``export PATH``. Spara fi
 1. [Front end] Installera NodeJS: https://nodejs.org/en/
     - Ladda ner den rekommenderade versionen
     - Välj rekommenderade inställningar
+
+
+***
+Härifrån kan det vara fördelaktigt att följa guiden för MAC och komplettera med resten av denna guide. Särskilt vad gäller _virtuel miljö_, _klona projektet_, _installera beroenden_ och allt som har med pycharm att göra.
 
 ### Installera Pycharm
   1. Skapa studentkonto och ladda ner Pycharm från: https://www.jetbrains.com/student/
