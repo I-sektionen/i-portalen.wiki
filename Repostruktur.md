@@ -1,5 +1,5 @@
 # Filstruktur för i-portalen
-Det är inte helt lätt att förstå var en kan hitta viktiga/relevanta filer som ny webgroup:are. Denna sida är till för att underlätta denna process genom att beskriva den generella uppbyggnaden av filstrukturen.
+Det är inte helt lätt att förstå var en kan hitta viktiga/relevanta filer som ny webgroup:are. Denna sida är till för att underlätta denna process genom att beskriva den generella uppbyggnaden av repon.
 
 ## Top level
     i-portalen/
