@@ -13,7 +13,7 @@ Här ligger främst configurationsfiler. Den enda filen som ni behöver hålla k
 Innehåller filer som Docker behöver för att deploy:a sidan. 
 
     i-portalen/sass/*
-Ligger alla .sass, .scss files som då kompileras till .css.
+Ligger de allra flesta .sass, .scss files som då kompileras till .css.
 
     i-portalen/wsgi/*
 Här ligger hela sidan.
