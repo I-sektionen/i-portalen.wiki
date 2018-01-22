@@ -1,4 +1,4 @@
-# Filstruktur för i-portalen
+# Repostruktur för i-portalen
 Det är inte helt lätt att förstå var en kan hitta viktiga/relevanta filer som ny webgroup:are. Denna sida är till för att underlätta denna process genom att beskriva den generella uppbyggnaden av repon.
 
 ## Top level
@@ -13,7 +13,7 @@ Här ligger främst configurationsfiler. Den enda filen som ni behöver hålla k
 Innehåller filer som Docker behöver för att deploy:a sidan. 
 
     i-portalen/sass/*
-Innehåller configurationsfiler för sass. Bör ni inte behöva röra.
+Ligger alla .sass, .scss files som då kompileras till .css.
 
     i-portalen/wsgi/*
 Här ligger hela sidan.
